@@ -1,0 +1,24 @@
+import { Carousel } from "react-responsive-carousel";
+import "react-responsive-carousel/lib/styles/carousel.min.css";
+import {img} from './img/data'
+import classes from './CarouselEffect.module.css';
+
+const CarouselEffect = () => {
+  return <div>
+    <Carousel 
+      autoPlay={true}
+      infiniteLoop={true}
+      showIndicators={false}
+      showThumbs={false}
+    >
+        {
+            img.map((imageItemLink) => {
+                return <img src={imageItemLink} alt="" />
+            })
+        }
+    </Carousel>
+    <div className={classes.hero__img}></div>
+  </div>;
+};
+
+export default CarouselEffect;
